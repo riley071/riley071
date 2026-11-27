@@ -1,135 +1,225 @@
-<h1 align="center">
-  👋 Hi, I'm Emmanuel Matewere
-</h1>
+ 
+<h1 align="center">👋 Hi, I'm Emmanuel Matewere</h1>
 
 <p align="center">
-💻 Full-Stack Web Developer | UI/UX Enthusiast | Product Builder  
-📍 Blantyre, Malawi  
+  💻 Full-Stack Developer | UI/UX Enthusiast | Product Builder<br/>
+  📍 Blantyre, Malawi
+</p>
+
+<p align="center">
+  <a href="https://github.com/riley071">
+    <img src="https://img.shields.io/badge/GitHub-riley071-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/emmanuel-matewere-b5a39218b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://emmanuel-matewere07.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel" />
+  </a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a full-stack web developer focused on building practical, scalable, and user-centered digital systems and products.
+I'm a Full-Stack Web Developer and Computing Information Systems graduate passionate about building practical digital solutions that solve real-world problems.
 
-I enjoy turning ideas into real-world applications that solve problems in business, communication, and digital services.
+My work focuses on developing web applications, business systems, e-commerce platforms, and digital products. I enjoy working across the full development process, from understanding a problem and designing the user experience to developing, testing, and deploying the final product.
 
-- 🎓 Bachelor’s Degree in Computing Information Systems  
-- ⚡ Skilled in PHP, MySQL, JavaScript & React.js  
-- 🚀 Experience building both systems and production web platforms  
-- 🔍 Interested in fintech, e-commerce, and scalable web applications  
-- 🎯 Passionate about solving real problems through technology  
+I work with technologies such as React, Next.js, PHP, Node.js, Laravel, MySQL, PostgreSQL, and Supabase.
 
----
-
-## 🧠 What I Do
-
-- Full-Stack Web Development  
-- Backend Systems (PHP / MySQL)  
-- UI/UX Implementation  
-- Database Design & Optimization  
-- Digital Product Development  
+I'm particularly interested in fintech, e-commerce, business automation, and the role technology can play in accelerating digital transformation in Malawi.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛍️ Thread MW (threadmw.com)
-An e-commerce platform built for a clothing brand to move beyond WhatsApp-based selling into a structured online shopping experience.
+### 1. ThreadMW – E-commerce Platform
 
-**Tech Stack:** PHP, MySQL, JavaScript  
-**Focus:**
-- Product catalog system  
-- Improved customer browsing experience  
-- Structured online ordering flow  
-- Designed to replace unstructured social selling methods  
+An e-commerce platform designed to help customers discover and purchase products through a modern online shopping experience.
 
----
+**Key Features:**
+- Customer accounts and authentication
+- Product discovery, search, and filtering
+- Shopping cart and wishlist
+- Admin dashboard and product management
+- Online payment integration
+- Delivery options and order management
+- WhatsApp order confirmation
+- Progressive Web App (PWA) capabilities
+- Web push notifications
 
-### 🎧 NsimaBeats (nsimabeats.com)
-A digital music platform designed for music distribution, discovery, and artist engagement.
+**Tech Stack:** React, Vite, Tailwind CSS, Supabase, PayChangu, Twilio, Resend.
 
-**Tech Stack:** React.js, JavaScript, API Integration  
-**Contributions:**
-- UI/UX improvements  
-- Component development  
-- Unit testing support  
-- Payment integration learning (OneKhusa, PayChangu ecosystem exposure)  
+🔗 [Visit ThreadMW](https://threadmw.com)
 
 ---
 
-### 🔹 Gym Management System
-A full-stack system for managing gym operations including memberships, attendance, and billing.
+### 2. NsimaBeats – Music Marketplace
 
-**Tech Stack:** PHP, MySQL, JavaScript  
-**Features:**
-- QR-based attendance tracking  
-- Membership management  
-- Automated billing system  
-- Admin dashboard  
+A digital music marketplace built to provide a platform for music discovery and distribution, connecting artists with listeners.
 
----
+**Key Features:**
+- User authentication
+- Music discovery and browsing
+- Artist and listener experiences
+- Audio storage and management
+- Marketplace functionality
+- Responsive user interface
 
-### 🔹 Help Desk Management System
-A ticketing system for managing IT support and customer service workflows.
+**Tech Stack:** React, Supabase, PostgreSQL.
 
-**Tech Stack:** PHP, MySQL  
-**Features:**
-- Ticket creation and tracking  
-- Role-based access control  
-- Notifications system  
-- Support analytics  
+🔗 [Visit NsimaBeats](https://nsimabeats.com)
 
 ---
 
-### 🔹 Sales & Inventory System
-A retail management system for tracking inventory and sales performance.
+### 3. GigMalawi – Freelance Marketplace
 
-**Tech Stack:** PHP, MySQL  
-**Features:**
-- Product inventory tracking  
-- Sales reporting  
-- Barcode-based management  
-- Multi-user roles  
+A full-stack freelance marketplace concept designed to connect clients with freelancers in Malawi.
+
+**Key Features:**
+- Role-based authentication for clients, freelancers, and administrators
+- Job posting, searching, and filtering
+- Freelancer proposal submissions
+- Automatic contract creation after proposal acceptance
+- Client-freelancer messaging
+- Freelancer profiles, skills, portfolios, and hourly rates
+- Freelancer verification workflow
+- Administrative dashboard
+
+**Tech Stack:** Next.js, React, Tailwind CSS, Node.js, Express, PostgreSQL, Supabase, Prisma ORM, JWT.
 
 ---
 
-### 🔹 Social Media Campaign System
-A digital marketing platform for managing and tracking campaign performance.
+### 4. NBS Sales Reporting System – Business Automation
 
-**Tech Stack:** PHP, JavaScript, MySQL  
-**Features:**
-- Campaign scheduling  
-- Engagement tracking  
-- Performance analytics  
-- Reporting dashboard  
+A reporting system developed to improve the efficiency of sales reporting by replacing a largely manual reporting process with a centralised digital solution.
+
+**Key Features:**
+- Daily and weekly sales reports
+- Custom date-range reporting
+- Centralised reporting interface
+- Excel report exports
+- Structured sales data management
+
+**Tech Stack:** React, PHP, MySQL.
+
+---
+
+### 5. Sekulu265 – E-commerce Website
+
+A customer-facing e-commerce website developed for a footwear and accessories business, providing an online platform for showcasing products and strengthening its digital presence.
+
+**Key Features:**
+- Responsive product-focused interface
+- Product presentation and browsing
+- Modern UI/UX design
+- Mobile-friendly experience
+
+**Tech Stack:** React, Vite, Tailwind CSS.
+
+🔗 [Visit Sekulu265](https://sekulu265.com)
+
+---
+
+### 6. ModriTech Solutions – Company Website
+
+A corporate website for a technology startup focused on delivering digital solutions to businesses, entrepreneurs, and organisations.
+
+**Key Features:**
+- Responsive corporate website
+- Service presentation and business information
+- Interactive animations and modern UI
+- SEO-focused page structure
+- Contact and lead-generation experience
+
+**Tech Stack:** React, Vite, Tailwind CSS.
+
+🔗 [Visit ModriTech Solutions](https://www.morditechsolutionsmw.com)
+
+---
+
+### 7. UIFoundry – Frontend Design Showcase
+
+A curated frontend design showcase featuring website concepts, reusable interface elements, and design inspiration for developers.
+
+**Key Features:**
+- Searchable and filterable design gallery
+- Popularity and likes sorting
+- Eight responsive website designs with live previews
+- Component and Motion Lab catalogues
+- Design sections and reusable design tokens
+- Code examples and pricing-plan layouts
+
+**Tech Stack:** React 19, TypeScript, Vite 6, Tailwind CSS.
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Frontend Development**
+
+- HTML5, CSS3, JavaScript, TypeScript
+- React.js, Next.js
+- Tailwind CSS
+- Responsive UI/UX Development
+
+**Backend Development**
+
+- PHP, Laravel
+- Node.js, Express.js
+- REST APIs
+- Authentication and Role-Based Access Control
+
+**Databases & Backend Services**
+
+- MySQL
+- PostgreSQL
+- Supabase
+- Prisma ORM
+
+**Tools & Platforms**
+
+- Git & GitHub
+- VS Code
+- Postman
+- Vercel
+- Figma
+
+---
+
+## 🎯 Current Focus
+
+- Building scalable full-stack applications.
+- Developing practical digital products for businesses.
+- Exploring AI-assisted and agentic software development.
+- Improving software architecture and system design.
+- Contributing to Malawi's growing technology ecosystem.
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riley071&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=riley071&show_icons=true&theme=radical&hide_border=true" alt="Emmanuel's GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riley071&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" />
 </p>
 
 ---
 
-## 🚀 Current Focus
+## 📫 Connect With Me
 
-- Advancing React.js and modern frontend architecture  
-- Building scalable full-stack applications  
-- Improving system design and product thinking  
-- Expanding into fintech and e-commerce solutions  
-
----
-
-## 📫 Contact Me
-
-📧 Email: emzomatewere@gmail.com  
-📱 WhatsApp: +265 994 167 753  
-💼 LinkedIn: Emmanuel Matewere  
+- **Email:** emzomatewere@gmail.com
+- **WhatsApp:** +265 994 167 753
+- **LinkedIn:** [Emmanuel Matewere](https://linkedin.com/in/emmanuel-matewere-b5a39218b/)
+- **Portfolio:** [emmanuel-matewere07.vercel.app](https://emmanuel-matewere07.vercel.app)
+- **GitHub:** [github.com/riley071](https://github.com/riley071)
 
 ---
 
-⭐ Always open to collaboration and building impactful digital products.
+<p align="center">
+  <i>Building practical solutions, one project at a time. 🚀</i>
+</p>
