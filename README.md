@@ -22,13 +22,19 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full-Stack Web Developer and Computing Information Systems graduate passionate about building practical digital solutions that solve real-world problems.
+I'm a Full-Stack Software Developer, Computing Information Systems graduate, and technology entrepreneur behind Morditech Solutions MW, passionate about building scalable digital solutions that solve real-world problems.
 
-My work focuses on developing web applications, business systems, e-commerce platforms, and digital products. I enjoy working across the full development process, from understanding a problem and designing the user experience to developing, testing, and deploying the final product.
+My work focuses on developing web applications, enterprise management systems, e-commerce platforms, digital marketplaces, business automation solutions, and cloud-based infrastructure.
 
-I work with technologies such as React, Next.js, PHP, Node.js, Laravel, MySQL, PostgreSQL, and Supabase.
+I work across the entire software development lifecycle, from requirements analysis, system architecture, and UI/UX design to development, database management, security, deployment, and ongoing system maintenance.
 
-I'm particularly interested in fintech, e-commerce, business automation, and the role technology can play in accelerating digital transformation in Malawi.
+My current projects span digital music distribution, online marketplaces, food delivery platforms, business management systems, and public sector digital transformation solutions.
+
+My technical expertise includes React, Next.js, TypeScript, PHP, Node.js, Laravel, MySQL, PostgreSQL, Supabase, Docker, Linux, Nginx, Cloudflare, REST APIs, and CI/CD workflows. I also work with self-hosted infrastructure, VPS management, database migrations, and cloud deployments.
+
+I'm particularly interested in fintech, digital commerce, enterprise software, cloud computing, business automation, and building sustainable technology solutions that accelerate digital transformation in Malawi and across Africa.
+
+My goal is to build technology that goes beyond functionality — creating secure, scalable, and commercially viable solutions that deliver meaningful impact.
 
 ---
 
